@@ -1,0 +1,4 @@
+interface:
+  display_name: "Discover and Prove Mathematics"
+  short_description: "Discover mathematics and develop difficult proofs"
+  default_prompt: "Use $discover-prove-math. Begin with Labyrinth, Moonshot and Discover Hidden Math Structure in order. Try different approaches and record failures. Develop and review the proof with radical honesty. Report evidence, novelty and open steps."

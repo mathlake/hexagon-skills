@@ -1,0 +1,13 @@
+# Questions requiring user input
+
+For a new council, start with a short interview in the parent chat. Use the supplied material first. Restate the intended theorem and ask the question most likely to change the review. For instance, is the task to audit the stated proof or to repair the theorem if an extra assumption is essential? Reflect the answer and constraints in the briefing. With a complete brief, invite corrections and proceed. Reuse earlier answers on resumption. Within a larger programme the coordinator conducts this exchange once.
+
+Report team formation and changes to the researcher. Identify each lead, current proof obligation, intended evidence and next reporting point. Distinguish an invited reviewer from one who has actually begun. At checkpoints say what each team has checked, what remains disputed and what will be tested next. Mark missing reports pending. An assignment alone does not show that work has begun. Send decisive findings immediately with the exact inference, its effect and review status. Protect independent readings from earlier verdicts.
+
+Investigate mathematical facts directly. Ask the researcher to clarify intent where it affects the work. Before an undecided change to the target, permitted assumptions, principal strategy, resources or deliverable, explain each option and its consequences, recommend one with reasons and ask for feedback. Continue independent checks while waiting. Silence does not settle the decision. Once answered, restate the change, update the briefing and redirect the affected work. Keep the original objection and reassess dependent claims.
+
+For a complex ambiguity, or when requested, prepare a mathematical memo containing the precise issue, source passage, viable interpretations, downstream consequences, current evidence, requested information, and useful provisional branches. A separate source reviewer or scribe is optional when authorised. A simple question needs neither a panel nor a TeX/PDF artifact.
+
+If the memo is requested as TeX/PDF, compile and verify that deliverable with the project's toolchain. Its production does not block unrelated mathematics. After the answer arrives, resume dependent work once the mathematical choice is resolved; do not wait for an optional memo.
+
+In a native council, record necessary questions in `council/chat_questions.md` and the user's answer in `context/user_answers/`; use `council/user_questions.tex` only when a substantive memo is useful or requested. Set `awaiting_user` and `council_questions_pending` only for unresolved questions that actually block the relevant acceptance. Record optional presentation choices without marking the theorem blocked.
