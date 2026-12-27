@@ -1,6 +1,6 @@
 # Hexagon math writing skills
 
-Hexagon is making a collection of AI skills available to contributors who want write mathematics with an AI assistant. We're gathering multiple skills because we'd prefer that the papers on Hexagon reflect a variety of writing styles, and we encourage you to try a few and see which ones you like best.
+Hexagon is making a collection of AI skills available to contributors who want to write mathematics with an AI assistant. We're gathering multiple skills because we'd prefer that the papers on Hexagon reflect a variety of writing styles. We encourage you to try a few, see which ones you like best, and adapt or improve them as their licenses permit.
 
 ## What is a skill?
 
@@ -8,7 +8,7 @@ A skill is a folder of instructions an AI assistant can use for a particular tas
 
 ## How to install a skill
 
-1. Download or clone a tagged release and pick a collection below. Follow the collection’s README when it calls for installing several skill folders together. [GitHub releases](https://github.com/mathlake/hexagon-skills/releases)
+1. Download or clone one of the collections below. Follow the collection’s README when it calls for installing several skill folders together. [GitHub releases](https://github.com/mathlake/hexagon-skills/releases)
 2. Copy or link each whole skill folder into one of the directories below. Start a new session and ask your assistant to use the skill by name.
 
 | Assistant | For all your projects | For one project |
@@ -16,7 +16,7 @@ A skill is a folder of instructions an AI assistant can use for a particular tas
 | [Codex](https://developers.openai.com/codex/skills) | `~/.agents/skills/` | `.agents/skills/` |
 | [Claude Code](https://code.claude.com/docs/en/skills) | `~/.claude/skills/` | `.claude/skills/` |
 
-For a one-off use, you can also point the assistant at the `SKILL.md` file in the download.
+For one-off use, you can also point the assistant directly at the downloaded `SKILL.md` file.
 
 ## The collections
 
