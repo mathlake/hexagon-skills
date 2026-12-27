@@ -11,6 +11,10 @@ A collection of agent skills for drafting, revising, and reviewing research math
 | See where a first reader gets stuck | Haruhisa Enomoto’s [Read a Research Paper](collections/enomoto/skills/read-research-paper/SKILL.md), with its [continuous first-reader protocol](collections/enomoto/skills/read-research-paper/references/first-reader-review.md) |
 | Give a fragmented draft a coherent structure | Yijun Yuan’s [Math Paper Rewrite](collections/math-paper-rewrite/skills/math-paper-rewrite/SKILL.md) |
 | Verify what a cited theorem says and whether it applies | Yijun Yuan’s [Math Reference Audit](collections/math-paper-audit/skills/math-reference-audit/SKILL.md). For a broader review, see [Math Paper Audit](collections/math-paper-audit/skills/math-paper-audit/SKILL.md). |
+| Plan an argument and check its cited inputs | [Proof Plan](collections/proof-skills/proof-plan/SKILL.md) |
+| Referee a specified passage of a proof | [Proof Referee](collections/proof-skills/proof-referee/SKILL.md) |
+| Apply findings that survived review and recheck the changed lines | [Proof Fix](collections/proof-skills/proof-fix/SKILL.md) |
+| Turn a proof write-up into journal-style LaTeX | [Proof Exposition](collections/proof-skills/proof-exposition/SKILL.md), with its [exposition protocol](collections/proof-skills/proof-exposition/PROTOCOL.md) and [style preferences](collections/proof-skills/proof-exposition/style-preferences.md) |
 
 ## Use a released copy
 
@@ -41,7 +45,8 @@ You can also point an assistant at the chosen `SKILL.md` and ask it to read the 
 - **Enomoto.** Keep the writer, reader, and prose polisher together. The optional coordinator also uses those siblings and has separate CLI requirements. [Upstream instructions](collections/enomoto/README.md)
 - **Yuan’s rewrite collection.** Keep all eight folders under its `skills/` directory together. [Upstream instructions](collections/math-paper-rewrite/README.md)
 - **Yuan’s audit collection.** Keep all seven folders under its `skills/` directory together, including when invoking the reference audit on its own. [Upstream instructions](collections/math-paper-audit/README.md)
+- **Proof Skills.** Copy or link the desired folders directly from `collections/proof-skills/`. The instructions are written for Claude Code. Keep the exposition protocol and style preferences with `proof-exposition`. [Installation instructions](collections/proof-skills/README.md)
 
 ## Sources and licenses
 
-Each collection is an unchanged copy of a pinned upstream source snapshot. The license and attribution for each collection travel with its files. See [upstream sources and notices](UPSTREAM.md) for exact revisions and credits.
+The imported collections preserve their upstream licenses and attribution. The Proof Skills bundle is published as supplied, with no separate license declaration. See [sources and notices](UPSTREAM.md) for exact revisions and credits.

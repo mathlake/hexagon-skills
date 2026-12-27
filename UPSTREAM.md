@@ -1,6 +1,6 @@
-# Upstream sources and notices
+# Sources and notices
 
-The files under `collections/` retain the licenses and notices of their respective upstream projects. The paths below contain the complete source snapshots for the listed revisions.
+The imported collections retain their upstream licenses and notices. The paths below contain the complete source snapshots for the listed revisions.
 
 | [`chao-xu`](collections/chao-xu/) | [`chaoxu/writing@1242c6ebcbb6`](https://github.com/chaoxu/writing/tree/1242c6ebcbb6a1dc0abc94d9f8a862284d97c6ef) | [MIT](collections/chao-xu/LICENSE) |
 | [`armstrong-loher`](collections/armstrong-loher/) | [`amelieloher/math-paper-skills@fb1899d40b6d`](https://github.com/amelieloher/math-paper-skills/tree/fb1899d40b6ddcfcdc749936bc8a3a811d027a40) | [CC BY 4.0](collections/armstrong-loher/LICENSE) |
@@ -14,4 +14,8 @@ The files under `collections/` retain the licenses and notices of their respecti
 - **Yijun Yuan’s Math Paper Rewrite.** The [NOTICE](collections/math-paper-rewrite/NOTICE.md) credits FrenzyMath’s Pharos and explains which files are historical sources and which are adaptations.
 - **Yijun Yuan’s Math Paper Audit.** The [NOTICE](collections/math-paper-audit/NOTICE) credits FrenzyMath’s Danus and identifies the source revision and adaptation.
 
-Hexagon’s release tag identifies a specific set of upstream revisions. For an update, review and pin a new upstream revision, retain its applicable licenses and notices, check the skill folders and their relative references, and record the change before tagging a release.
+## Proof Skills
+
+The [Proof Skills bundle](collections/proof-skills/) was supplied directly for this collection. It contains four skills for planning, refereeing, revising, and presenting proofs. The skill files and their Markdown references are reproduced as supplied. The bundle did not include a separate license declaration.
+
+Hexagon’s release tag identifies a specific set of source snapshots. For an update, review the new source revision, retain its applicable licenses and notices, check the skill folders and their relative references, and record the change before tagging a release.
